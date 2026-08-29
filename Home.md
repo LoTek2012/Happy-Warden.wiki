@@ -1,1 +1,1 @@
-Welcome to the Happy-Warden wiki!
+**Bienvenue sur le wiki du mod Minecraft Happy Warden !**
