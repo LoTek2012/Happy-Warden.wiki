@@ -7,7 +7,7 @@ Happy Warden est un mod Minecraft qui ajoute un Warden joyeux, une version plus 
 * Version de Minecraft : **1.16.5***
 * Mod loader : **Forge**
 
-> INFO :
+> **Info :**
 > Le Warden et le Sculk vanilla ne sont pas présent en 1.16.5
 
 ## Les bases
